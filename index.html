@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CareerPath Guide</title>
+  <meta name="description" content="CareerPath Guide — professional career guidance and development resources">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="text-gray-800">
+  <!-- Header -->
+  <header class="bg-blue-700 text-white sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="#" class="text-xl font-semibold">CareerPath Guide</a>
+      <nav class="hidden md:flex gap-6 text-sm">
+        <a href="#services" class="hover:text-gray-200">Services</a>
+        <a href="#resources" class="hover:text-gray-200">Resources</a>
+        <a href="#mentorship" class="hover:text-gray-200">Mentorship</a>
+        <a href="#contact" class="hover:text-gray-200">Contact</a>
+      </nav>
+      <button class="md:hidden">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-r from-blue-600 to-blue-400 text-white">
+    <div class="max-w-6xl mx-auto px-6 py-20 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold">Shape Your Professional Future</h1>
+      <p class="mt-4 text-lg">Expert guidance, mentorship, and tools to help you achieve your career goals.</p>
+      <div class="mt-6">
+        <a href="#services" class="bg-white text-blue-700 px-5 py-3 rounded font-semibold">Explore Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="max-w-6xl mx-auto px-6 py-16">
+    <h2 class="text-2xl font-bold text-center">Our Professional Guidance Services</h2>
+    <p class="text-center text-gray-600 mt-2">Comprehensive career support for students and professionals.</p>
+    <div class="grid md:grid-cols-3 gap-6 mt-10">
+      <div class="p-6 border rounded-lg">
+        <h3 class="font-semibold text-lg">Career Counselling</h3>
+        <p class="mt-2 text-sm text-gray-600">Personalized one-on-one counselling to identify your strengths, interests, and best career paths.</p>
+      </div>
+      <div class="p-6 border rounded-lg">
+        <h3 class="font-semibold text-lg">Resume & Interview Coaching</h3>
+        <p class="mt-2 text-sm text-gray-600">Get expert help to create an ATS-optimized resume and prepare confidently for interviews.</p>
+      </div>
+      <div class="p-6 border rounded-lg">
+        <h3 class="font-semibold text-lg">Skill Development Workshops</h3>
+        <p class="mt-2 text-sm text-gray-600">Participate in hands-on workshops on communication, leadership, and digital skills.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resources Section -->
+  <section id="resources" class="bg-gray-50 py-16">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-2xl font-bold text-center">Career Resources</h2>
+      <p class="text-center text-gray-600 mt-2">Helpful guides, articles, and assessments to support your journey.</p>
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <div class="p-6 bg-white rounded-lg shadow">
+          <h3 class="font-semibold">Career Planning Toolkit</h3>
+          <p class="mt-2 text-sm text-gray-600">Download our free step-by-step guide to setting achievable career goals.</p>
+        </div>
+        <div class="p-6 bg-white rounded-lg shadow">
+          <h3 class="font-semibold">Personality & Interest Tests</h3>
+          <p class="mt-2 text-sm text-gray-600">Understand yourself better and align your strengths with the right profession.</p>
+        </div>
+        <div class="p-6 bg-white rounded-lg shadow">
+          <h3 class="font-semibold">Industry Insights Blog</h3>
+          <p class="mt-2 text-sm text-gray-600">Stay updated with the latest trends, job roles, and emerging industries.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mentorship Section -->
+  <section id="mentorship" class="max-w-6xl mx-auto px-6 py-16">
+    <h2 class="text-2xl font-bold text-center">Mentorship Program</h2>
+    <p class="text-center text-gray-600 mt-2">Connect with professionals who can guide you based on real-world experience.</p>
+    <div class="mt-10 grid md:grid-cols-2 gap-6">
+      <div class="p-6 border rounded-lg">
+        <h3 class="font-semibold text-lg">For Students</h3>
+        <p class="mt-2 text-sm text-gray-600">Explore fields of interest, get career advice, and prepare for internships and first jobs.</p>
+      </div>
+      <div class="p-6 border rounded-lg">
+        <h3 class="font-semibold text-lg">For Working Professionals</h3>
+        <p class="mt-2 text-sm text-gray-600">Plan career transitions, build leadership skills, and expand your professional network.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <footer id="contact" class="bg-blue-800 text-white py-10">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-8">
+      <div>
+        <h3 class="font-semibold text-lg">Get in Touch</h3>
+        <p class="mt-2 text-sm opacity-80">Have questions or need career advice? Send us a message below.</p>
+      </div>
+      <form id="contactForm" class="grid gap-3">
+        <input name="name" placeholder="Your Name" class="px-3 py-2 rounded text-gray-900" required>
+        <input name="email" type="email" placeholder="Your Email" class="px-3 py-2 rounded text-gray-900" required>
+        <textarea name="message" placeholder="Your Message" class="px-3 py-2 rounded text-gray-900" required></textarea>
+        <button type="submit" class="bg-white text-blue-700 font-semibold px-4 py-2 rounded">Send Message</button>
+        <p id="formMsg" class="text-sm opacity-80"></p>
+      </form>
+    </div>
+    <div class="max-w-6xl mx-auto px-6 mt-10 text-sm opacity-70">© 2025 CareerPath Guide — Empowering Your Future.</div>
+  </footer>
+
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      document.getElementById('formMsg').innerText = 'Thank you! We will respond to your query soon.';
+      this.reset();
+    });
+  </script>
+</body>
+</html>
